@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+/* .react-confirm-alert-overlay{
+    background-color: var(--color-green-400) !important;
+    opacity: 20% !important;
+} */
+.react-confirm-alert-body {
+    background-color: var(--color-green-100) !important;
+}
+.react-confirm-alert-body> h1{
+    font-weight: 700 !important; 
+    font-size: 1.125rem !important;
+}
+
+.react-confirm-alert-body button{
+    background-color: var(--color-green-400) !important;
+    color: black !important;
+    border-radius: calc(infinity * 1px) !important;
+}
+.react-confirm-alert-body button:hover{
+    background-color: var(--color-green-300) !important;
+}
+
+
+
+/* #05df72 */
